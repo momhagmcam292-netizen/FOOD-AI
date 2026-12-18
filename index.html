@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="حلل وجبتك واعرف السعرات والبروتين باستخدام الذكاء الاصطناعي">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+  <title>MIMO Nutrition AI</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="logo">M</div>
+      <div><h1>MIMO Nutrition AI</h1><p>افهم أكلك.. وحقق هدفك 💪</p></div>
+      <span class="tag">نسخة تجريبية</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">تحليل الوجبات بالذكاء الاصطناعي</div>
+      <h2>صوّر أكلك،<br><span>واعرف قيمته الغذائية</span></h2>
+      <p>ارفع صورة واضحة للطبق، والذكاء الاصطناعي هيحاول يتعرف على مكوناته ويقدّر السعرات والبروتين.</p>
+    </section>
+
+    <section class="upload-card">
+      <label class="drop" for="photo">
+        <div class="camera">📸</div>
+        <strong>اختار صورة الوجبة</strong>
+        <span>صوّر بالكاميرا أو اختار صورة من المعرض</span>
+        <input id="photo" type="file" accept="image/*" capture="environment">
+      </label>
+      <img id="preview" alt="معاينة الوجبة" hidden>
+      <button id="analyze" disabled>حلّل الوجبة ✨</button>
+      <p class="hint" id="status">يفضّل تصوير الطبق من أعلى وفي إضاءة جيدة.</p>
+    </section>
+
+    <section id="result" class="result" hidden>
+      <div class="result-head"><div><span class="eyebrow">نتيجة التحليل</span><h2 id="mealName">وجبتك</h2></div><span class="confidence" id="confidence"></span></div>
+      <div class="metrics">
+        <div class="metric"><span>🔥 السعرات</span><b id="calories">—</b><small>كيلو كالوري</small></div>
+        <div class="metric"><span>💪 البروتين</span><b id="protein">—</b><small>جرام</small></div>
+        <div class="metric"><span>🍞 الكربوهيدرات</span><b id="carbs">—</b><small>جرام</small></div>
+        <div class="metric"><span>🥑 الدهون</span><b id="fat">—</b><small>جرام</small></div>
+      </div>
+      <h3>مكونات الوجبة</h3>
+      <div id="items" class="items"></div>
+      <p id="notes" class="notes"></p>
+      <button id="save" class="secondary">احفظ في سجل اليوم</button>
+    </section>
+
+    <section class="history">
+      <div class="section-title"><h3>سجل الوجبات</h3><button id="clearHistory" class="text-btn">مسح السجل</button></div>
+      <div id="historyList"><p class="empty">لسه مفيش وجبات محفوظة.</p></div>
+    </section>
+    <footer>التقديرات تقريبية وليست بديلاً عن ميزان الطعام أو أخصائي التغذية.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
